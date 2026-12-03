@@ -16,3 +16,15 @@
 .night-colors{margin:clamp(24px,5vw,48px) auto 12px;display:flex;align-items:center;justify-content:center;gap:12px}.night-colors .gem{display:block;width:clamp(45px,8vw,70px);aspect-ratio:1;border:3px double #f8d384;border-radius:50%;background:radial-gradient(circle at 30% 22%,#f3d9ff,#bb83d5 48%,#6a3e90 92%);box-shadow:0 0 0 2px #896326,inset 0 2px 8px #fff7,0 4px 12px #0007}.night-colors .green-gem{background:radial-gradient(circle at 30% 22%,#8ac78c,#17844b 45%,#064c37 94%)}.night-colors .sprig{width:clamp(40px,12vw,90px);height:42px;color:#e4bc70}.night-colors .sprig:last-child{transform:scaleX(-1)}
 .night-reserved{max-width:590px;margin:auto;font:500 italic clamp(25px,5.2vw,45px)/1.17 var(--serif);color:#fff0c9;text-wrap:balance}.night-reserved .purple{color:#d8a8ef}.night-reserved .green{color:#acd885}
 @media(max-width:420px){#detalles-noche{padding-inline:9px}.night-panel{padding-inline:10px}.night-cards{gap:8px}.night-card{padding-inline:5px}.night-card h3{font-size:clamp(18px,5.5vw,23px)}.night-value{font-size:clamp(15px,4.7vw,20px);min-height:43px}.night-panel h2{font-size:clamp(36px,10vw,44px)}.night-icon{width:89px;height:75px}}
+
+/* Lluvia de sobres — tarjeta marfil, referencia aprobada. */
+.gift-section{position:relative;isolation:isolate;overflow:hidden;padding:clamp(30px,5vw,64px) 18px;background:radial-gradient(ellipse at 50% 40%,#f4edda,#e4dec0);border-bottom:3px double var(--gold);text-align:center;color:#31533a}
+.gift-paper{position:relative;isolation:isolate;overflow:hidden;width:min(100%,540px);margin:auto;padding:clamp(22px,5vw,42px) clamp(15px,5vw,36px) 32px;border:1px solid #b69a5a80;border-radius:28px 9px 28px 9px;background:#fff9e8;box-shadow:0 13px 35px #66532a1c,inset 0 0 0 5px #d9c7a325}
+.gift-paper::before{content:"";position:absolute;inset:0;z-index:-1;background-image:url("assets/escenarios/gift-botanical.svg");background-size:200px 180px;opacity:.48;pointer-events:none}
+.gift-envelope-art{display:block;width:clamp(138px,35vw,198px);height:auto;margin:0 auto 9px;filter:drop-shadow(0 5px 5px #5e472426)}
+.gift-paper h2{font-size:clamp(39px,10vw,62px);line-height:1.12;margin:8px auto 18px;color:#1d7850;font-weight:400;text-shadow:none}
+.gift-message{max-width:420px;margin:auto;font:500 clamp(19px,4.9vw,25px)/1.48 var(--serif);color:#36573f;text-wrap:pretty}
+.gift-thanks{max-width:390px;margin:16px auto 0;font:500 italic clamp(18px,4.7vw,24px)/1.42 var(--serif);color:#446047;text-wrap:balance}
+.night-value.gift-link{cursor:pointer;transition:filter .2s,transform .2s}
+.night-value.gift-link:hover{filter:brightness(1.1);transform:translateY(-2px)}
+@media(max-width:420px){.gift-section{padding-inline:12px}.gift-paper{padding-inline:15px}.gift-paper h2{margin-bottom:15px}}
