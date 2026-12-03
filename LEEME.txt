@@ -1,0 +1,13 @@
+OKIANYS LIANETH — EL REINO DE LAS LUCIÉRNAGAS — V2
+
+1. Descomprime el ZIP y abre la carpeta Okianys_XV_V2 en VS Code.
+2. Abre index.html con Live Server o directamente con Chrome. No necesitas Node ni instalar dependencias.
+3. Galería: coloca tus fotos reales en assets/fotos. Abre config.js y agrega objetos a fotos, por ejemplo:
+   { src: 'assets/fotos/foto-03.jpg', titulo: 'Mi sesión' },
+   Se añaden automáticamente; se pueden desplazar y ampliar.
+4. Recuerdos: después de la fiesta agrega imágenes a recuerdos en config.js. El mensaje Coming soon desaparecerá cuando haya recuerdos.
+5. Música: coloca tu pista original en assets/musica y establece musica: 'assets/musica/cancion.mp3'. Se iniciará al abrir la invitación si el navegador lo permite. No se incluye música aún.
+6. Ubicación: reemplaza el enlace de búsqueda provisional en config.js por el enlace exacto del salón.
+7. Cambia la paleta y animaciones en estilos.css, los textos en index.html y la lógica en principal.js.
+8. Antes de publicar, verifica los datos, el aspecto en móvil y que todas las imágenes estén autorizadas para compartir. La galería contiene recortes de dos fotos reales que no muestran el traje completo; no agregues fotos del vestido de revelación antes del evento. La portada usa el retrato alternativo previo, no se ha vuelto a generar su rostro.
+9. Publicación: sube el contenido de la carpeta a tu servicio de hosting cuando estés satisfecho. No hay servidor ni almacenamiento de fotos público automatizado; las fotos se agregan editando config.js y volviendo a publicar. Las tipografías Google son opcionales; sin conexión se usan fuentes del sistema.
