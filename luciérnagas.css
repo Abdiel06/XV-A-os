@@ -1,0 +1,22 @@
+/* Luciérnagas: ilustración de cristal, oro y alas luminosas. */
+#luces{background:linear-gradient(180deg,#081e20a6,#14212655 50%,#081e20b3),url('assets/escenarios/lagoon.webp') center/cover}
+#luces .shell{padding:clamp(45px,7vw,85px) 16px}
+#luces h2{max-width:640px;font-size:clamp(37px,6vw,65px);line-height:1.15;margin:10px auto 22px}
+#luces .firefly-game{width:min(100%,360px);height:310px;margin:0 auto 14px;background:transparent;border:0;border-radius:0;overflow:visible}
+#luces .jar{width:170px;height:210px;bottom:2px;left:50%;filter:drop-shadow(0 6px 6px #0006) drop-shadow(0 0 10px #f6cf7630)}
+#luces .jar.full{filter:drop-shadow(0 0 22px #ffdc7a)}
+#luces .jar-stars .jar-light{opacity:0;transition:opacity .5s}
+#luces .jar-stars .jar-light.caught{opacity:1}
+#luces .game-fly{width:58px;height:58px;animation:lantern-fly 3s ease-in-out infinite alternate;animation-delay:var(--delay);padding:0;z-index:2}
+#luces .game-fly::before,#luces .game-fly::after{content:none}
+#luces .game-fly svg{width:49px;height:49px;overflow:visible;filter:drop-shadow(0 0 8px #ffcb44) drop-shadow(0 0 14px #ffd87780)}
+#luces .game-fly .wing{transform-origin:50% 50%;animation:wing-flash .28s ease-in-out infinite alternate}
+#luces .game-fly.caught{opacity:0;animation:none}
+#luces #game-status{display:table;margin:10px auto 14px;padding:7px 23px;background:#142820c9;border:1px solid #c9a763;border-radius:100px;font:600 16px/1.4 var(--serif);letter-spacing:.08em;color:#fff1bb}
+#luces .jar-action{display:block;border:0;background:none;color:#f7e7bf;text-decoration:underline;text-underline-offset:4px;margin:8px auto;font:italic 17px/1.4 var(--serif);padding:7px}
+#luces #game-reset{margin:8px auto}
+#luces .fly-traveler{position:fixed;pointer-events:none;z-index:100;width:48px;height:48px;filter:drop-shadow(0 0 10px #ffdc64)}
+@keyframes lantern-fly{from{transform:translate(-5px,5px) rotate(-8deg)}to{transform:translate(7px,-7px) rotate(7deg)}}
+@keyframes wing-flash{from{opacity:.65}to{opacity:1}}
+@media(max-width:420px){#luces .firefly-game{width:min(100%,330px);height:290px}#luces .jar{width:151px;height:194px}#luces .game-fly{width:48px;height:48px}#luces .game-fly svg{width:43px;height:43px}}
+@media(prefers-reduced-motion:reduce){#luces .game-fly,#luces .wing{animation:none!important}}
