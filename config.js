@@ -1,7 +1,7 @@
 // Edita este archivo para agregar fotografías, música y recuerdos.
 window.INVITACION = {
   fecha: '2026-12-26T19:00:00-05:00',
-  ubicacion: 'https://maps.app.goo.gl/Ev59tAfjLBo9NRkh9', // Enlace original proporcionado para el evento.
+  ubicacion: 'https://maps.app.goo.gl/LdUsWJAWzhwCUVNRA', // Enlace original proporcionado para el evento.
   musica: 'assets/musica/okianys-52s.m4a', // ejemplo: 'assets/musica/cancion.mp3'
   fotos: [
     { src: 'assets/fotos/portrait.webp', titulo: 'Un retrato de mi sesión' },
